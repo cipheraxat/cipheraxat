@@ -6,7 +6,7 @@
 
 SDE2 @ Barclays · backend, distributed systems, AI agents, Inference
 
-**28 PRs merged upstream** into vLLM, vLLM-Omni, SGLang, NVIDIA Dynamo, Mooncake, Kubernetes, VS Code and Grafana
+**29 PRs merged upstream** into vLLM, vLLM-Omni, SGLang, NVIDIA Dynamo, Mooncake, Kubernetes, VS Code and Grafana
 
 [LinkedIn](https://www.linkedin.com/in/akshatanand1999) · [Twitter](https://twitter.com/hey_akshat) · [Email](mailto:akshatanandmallik@gmail.com)
 
@@ -16,7 +16,7 @@ SDE2 @ Barclays · backend, distributed systems, AI agents, Inference
 
 **About me**
 
-Akshat Anand is a Software Development Engineer II (SDE2) at Barclays, based in India, working on backend systems, distributed systems, LLM inference and AI agents. He has 28 pull requests merged into open-source projects including vLLM, SGLang, NVIDIA Dynamo, Kubernetes and VS Code.
+Akshat Anand is a Software Development Engineer II (SDE2) at Barclays, based in India, working on backend systems, distributed systems, LLM inference and AI agents. He has 29 pull requests merged into open-source projects including vLLM, SGLang, NVIDIA Dynamo, Kubernetes and VS Code.
 
 ```yaml
 name: Akshat Anand
@@ -44,7 +44,7 @@ skills:
   ai_agents: [RAG, LangGraph, Tool calling, Multi-agent systems]
   cloud_devops: [AWS, Docker, Kubernetes, GitHub Actions, Cloudflare Workers]
 open_source:
-  merged_prs: 28
+  merged_prs: 29
   projects:
     - vLLM
     - vLLM-Omni
@@ -61,6 +61,7 @@ open_source:
 
 **Recent contributions · 2026**
 
+- ✅ **Mooncake**: hash `cache_salt` the way vLLM 0.31+ does, so Conductor prefix matches work again for salted requests ([#5928](https://github.com/kvcache-ai/Mooncake/pull/5928))
 - ✅ **Mooncake**: fix a Conductor end-to-end test that timed out on every run under msgpack-c 6 ([#5955](https://github.com/kvcache-ai/Mooncake/pull/5955))
 - ✅ **Mooncake**: stop a failed NVLink address relocation from leaving transfer batches stuck and leaking memory ([#5950](https://github.com/kvcache-ai/Mooncake/pull/5950))
 - ✅ **vLLM**: stop OTLP tracing crashing on the first request when log stats are disabled ([#68674](https://github.com/vllm-project/vllm/pull/68674))
