@@ -6,7 +6,7 @@
 
 SDE2 @ Barclays · backend, distributed systems, AI agents, Inference
 
-**32 PRs merged upstream** into vLLM, vLLM-Omni, SGLang, NVIDIA Dynamo, Mooncake, Kubernetes, VS Code and Grafana
+**33 PRs merged upstream** into vLLM, vLLM-Omni, SGLang, NVIDIA Dynamo, Mooncake, Kubernetes, VS Code and Grafana
 
 [LinkedIn](https://www.linkedin.com/in/akshatanand1999) · [Twitter](https://twitter.com/hey_akshat) · [Email](mailto:akshatanandmallik@gmail.com)
 
@@ -16,7 +16,7 @@ SDE2 @ Barclays · backend, distributed systems, AI agents, Inference
 
 **About me**
 
-Akshat Anand is a Software Development Engineer II (SDE2) at Barclays, based in India, working on backend systems, distributed systems, LLM inference and AI agents. He has 32 pull requests merged into open-source projects including vLLM, SGLang, NVIDIA Dynamo, Kubernetes and VS Code.
+Akshat Anand is a Software Development Engineer II (SDE2) at Barclays, based in India, working on backend systems, distributed systems, LLM inference and AI agents. He has 33 pull requests merged into open-source projects including vLLM, SGLang, NVIDIA Dynamo, Kubernetes and VS Code.
 
 ```yaml
 name: Akshat Anand
@@ -44,7 +44,7 @@ skills:
   ai_agents: [RAG, LangGraph, Tool calling, Multi-agent systems]
   cloud_devops: [AWS, Docker, Kubernetes, GitHub Actions, Cloudflare Workers]
 open_source:
-  merged_prs: 32
+  merged_prs: 33
   projects:
     - vLLM
     - vLLM-Omni
@@ -61,6 +61,7 @@ open_source:
 
 **Recent contributions · 2026**
 
+- ✅ **NVIDIA Dynamo**: report a benchmark point with no AIPerf results as missing instead of a 100% improvement, so real regressions stay visible ([#20438](https://github.com/ai-dynamo/dynamo/pull/20438))
 - ✅ **SGLang**: fix diffusion select01 kernels reading the wrong rows from strided modulation tensors, and drop a zero scale-shift fast path that ignored `scale_constant` ([#56285](https://github.com/sgl-project/sglang/pull/56285))
 - ✅ **Mooncake**: accept vLLM's default `vllm-none-hash` seed so Conductor stops rejecting vLLM services that run with default settings ([#6028](https://github.com/kvcache-ai/Mooncake/pull/6028))
 - ✅ **NVIDIA Dynamo**: count EXIF-rotated images from their displayed size, so the KV router's image token count matches vLLM's for every model family ([#19919](https://github.com/ai-dynamo/dynamo/pull/19919))
